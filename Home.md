@@ -1,6 +1,6 @@
 <h1>DS340WProj Wiki</h1>
 
-<p>Welcome to the <strong>DS340WProj</strong> wiki! This repository explores methodologies and quantitative evaluation metrics for Explainable AI (XAI) applied to deepfake detection.</p>
+<p>Welcome to the <strong>DS340WProj</strong> wiki! This repository explores methodologies and quantitative evaluation metrics for detecting AI generated Images.</p>
 
 <h2>Parent Page</h2>
 <p>Our project draws inspiration from the paper titled <a href="https://arxiv.org/pdf/2311.12397v3" target="_blank">PatchCraft: Exploring Texture Patch for Efficient AI-generated Image Detection</a>. 
