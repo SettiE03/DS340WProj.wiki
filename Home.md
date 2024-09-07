@@ -22,4 +22,8 @@
   This paper proposes a deepfake detection algorithm leveraging an enhanced vision transformer for improved performance.</li>
 </ul>
 
+
+
+
+
 <p>Feel free to explore the repository and these resources to deepen your understanding of XAI and its role in detecting deepfakes!</p>
