@@ -1,9 +1,9 @@
 <h1>DS340WProj Wiki</h1>
 
-<p>Welcome to the <strong>DS340WProj</strong> wiki! This repository explores methodologies and quantitative evaluation metrics for detecting AI generated Images.</p>
+<p>Welcome to the <strong>DS340WProj</strong> wiki! This repository explores methodologies and quantitative evaluation metrics for detecting AI-generated images.</p>
 
 <h2>Parent Page</h2>
-<p>Our project draws inspiration from the paper titled <a href="https://arxiv.org/pdf/2311.12397v3" target="_blank">PatchCraft: Exploring Texture Patch for Efficient AI-generated Image Detection</a>. 
+<p>Our project draws inspiration from the paper titled <a href="https://arxiv.org/pdf/2311.12397v3" target="_blank">PatchCraft: Exploring Texture Patch for Efficient AI-generated Image Detection</a>.</p>
 
 <h2>Supporting Papers</h2>
 <p>Here are some additional papers that provide insights into the foundational concepts of XAI and its applications in deepfake detection:</p>
@@ -17,13 +17,9 @@
 
   <li><a href="https://ieeexplore.ieee.org/abstract/document/9721302" target="_blank"><strong>Deepfake Detection: A Systematic Literature Review</strong></a><br>
   A review of the state-of-the-art techniques for detecting deepfakes, with emphasis on detection accuracy and challenges.</li>
-
-  <li><a href="https://link.springer.com/article/10.1007/s10489-022-03867-9" target="_blank"><strong>DeepFake Detection Algorithm Based on Improved Vision Transformer</strong></a><br>
-  This paper proposes a deepfake detection algorithm leveraging an enhanced vision transformer for improved performance.</li>
+  
+  <li><a href="https://cdn.techscience.cn/ueditor/files/iasc/TSP_IASC-35-2/TSP_IASC_29653/TSP_IASC_29653.pdf" target="_blank"><strong>Detecting Deepfake Images Using Deep Learning Techniques and Explainable AI Methods</strong></a><br>
+  This paper delves into the integration of deep learning with explainable AI techniques for deepfake image detection.</li>
 </ul>
-
-
-
-
 
 <p>Feel free to explore the repository and these resources to deepen your understanding of XAI and its role in detecting deepfakes!</p>
