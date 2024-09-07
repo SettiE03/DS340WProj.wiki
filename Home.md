@@ -22,4 +22,18 @@
   This paper delves into the integration of deep learning with explainable AI techniques for deepfake image detection.</li>
 </ul>
 
-<p>Feel free to explore the repository and these resources to deepen your understanding of XAI and its role in detecting deepfakes!</p>
+<h2>Presentations</h2>
+<ul>
+  <li><a href="https://www.slideshare.net/slideshow/deepfake-detection-238925775/238925775#14" target="_blank">Deepfake Detection SlideShare Presentation</a></li>
+  <li><a href="https://insights.sei.cmu.edu/documents/4469/2022_017_001_889120.pdf" target="_blank">Carnegie Mellon SEI Deepfake Detection Report</a></li>
+  <li><a href="https://www.youtube.com/watch?v=llVoaZXtvEo" target="_blank">YouTube Presentation on Deepfake Detection</a></li>
+</ul>
+
+<h2>YouTube Videos</h2>
+<ul>
+  <li><a href="https://www.youtube.com/watch?v=ZpRxvzavTE4" target="_blank">What is a Deepfake? - YouTube</a></li>
+  <li><a href="https://www.youtube.com/watch?v=jFHPEQi55Ko" target="_blank">How Deepfakes Are Made - YouTube</a></li>
+  <li><a href="https://www.youtube.com/watch?v=BuufkPTFt0E" target="_blank">Deepfake Detection Using AI - YouTube</a></li>
+</ul>
+
+<p>Feel free to explore the repository and these resources to deepen your understanding of XAI and its role in detecting ai generated content!</p>
