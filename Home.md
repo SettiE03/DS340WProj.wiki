@@ -5,6 +5,8 @@
 <h2>Parent Page</h2>
 <p>Our project draws inspiration from the paper titled <a href="https://arxiv.org/pdf/2311.12397v3" target="_blank">PatchCraft: Exploring Texture Patch for Efficient AI-generated Image Detection</a>.</p>
 
+https://github.com/hridayK/Detection-of-AI-generated-images
+
 <h2>Supporting Papers</h2>
 <p>Here are some additional papers that provide insights into the foundational concepts of XAI and its applications in deepfake detection:</p>
 
